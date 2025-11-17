@@ -31,7 +31,7 @@ You're using a **SERVERLESS** stack - NO Railway needed!
 | Service | Provider | URL | Status |
 |---------|----------|-----|--------|
 | **Frontend** | Vercel | https://court-case-packet.vercel.app | ✅ LIVE |
-| **Repository** | GitHub | https://github.com/subodhkc/Court-Case-Packet | ✅ LIVE |
+| **Repository** | GitHub | https://github.com/subodhkc/Ai-Ready | ✅ LIVE |
 
 ---
 

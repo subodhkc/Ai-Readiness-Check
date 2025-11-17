@@ -8,7 +8,7 @@
 
 ### Step 1: Add to GitHub Secrets
 
-1. Go to: https://github.com/subodhkc/Court-Case-Packet/settings/secrets/actions
+1. Go to: https://github.com/subodhkc/Ai-Ready/settings/secrets/actions
 2. Click "New repository secret"
 3. Add these:
 

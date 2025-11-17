@@ -778,7 +778,7 @@ railway run alembic upgrade head
 ```yaml
 name: casepack-api
 source:
-  repo: subodhkc/Court-Case-Packet
+  repo: subodhkc/Ai-Ready
   branch: main
   directory: backend
 build_command: pip install -r requirements.txt
@@ -797,7 +797,7 @@ envs:
 ```yaml
 name: casepack-worker
 source:
-  repo: subodhkc/Court-Case-Packet
+  repo: subodhkc/Ai-Ready
   branch: main
   directory: backend
 build_command: pip install -r requirements.txt

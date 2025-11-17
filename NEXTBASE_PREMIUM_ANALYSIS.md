@@ -478,7 +478,7 @@ await stripe.redirectToCheckout({ sessionId })
 ### **Phase 1: Setup Frontend Structure** (1 day)
 
 ```bash
-cd /home/user/Court-Case-Packet
+cd /home/user/Ai-Ready
 
 # Create Next.js frontend (if not exists, or enhance existing)
 cd frontend
@@ -934,7 +934,7 @@ export default async function DownloadPage({ params }) {
 ```bash
 # Choose one of the 10 landing templates
 cp -r /home/user/nextbase-landing-kit/landing-1 \
-      /home/user/Court-Case-Packet/landing-page
+      /home/user/Ai-Ready/landing-page
 
 # Customize for CasePack
 ```
@@ -1250,7 +1250,7 @@ export const api = {
 
 1. **Copy UI Components**
    ```bash
-   cd /home/user/Court-Case-Packet/frontend
+   cd /home/user/Ai-Ready/frontend
    cp -r /home/user/nextbase-component-kit/src/components/ui ./src/components/
    ```
 

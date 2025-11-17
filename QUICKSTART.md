@@ -8,8 +8,8 @@
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/subodhkc/Court-Case-Packet.git
-cd Court-Case-Packet
+git clone https://github.com/subodhkc/Ai-Ready.git
+cd Ai-Ready
 
 # 2. Set up environment
 cp .env.example .env
@@ -85,7 +85,7 @@ openssl rand -hex 32
 ### Step 2: Configure Environment (5 minutes)
 
 ```bash
-cd Court-Case-Packet
+cd Ai-Ready
 cp .env.example .env
 ```
 

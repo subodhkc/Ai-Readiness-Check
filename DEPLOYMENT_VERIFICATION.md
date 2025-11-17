@@ -80,7 +80,7 @@ adc8241 - Fix TypeScript build error - remove unused FileText import
 **Trigger:** Push to `claude/fix-vercel-pipeline-*` branches
 **Status:** Should be running now
 
-**Monitor at:** https://github.com/subodhkc/Court-Case-Packet/actions
+**Monitor at:** https://github.com/subodhkc/Ai-Ready/actions
 
 ---
 
@@ -335,4 +335,4 @@ git push
 
 **Last Updated:** 2025-11-16
 **Branch:** `claude/fix-vercel-pipeline-0123m8QxR7cBKvo5Zq11D4H9`
-**Next Check:** Monitor GitHub Actions at https://github.com/subodhkc/Court-Case-Packet/actions
+**Next Check:** Monitor GitHub Actions at https://github.com/subodhkc/Ai-Ready/actions

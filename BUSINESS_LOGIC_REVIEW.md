@@ -12,7 +12,7 @@ The HAIEC AI Readiness Scorecard implementation has several critical issues acro
 ### 1.1 CRITICAL: No Free Plan Assignment on User Signup
 **Severity: CRITICAL**
 **Files:**
-- `/home/user/Court-Case-Packet/src/app/api/auth/signup/route.ts`
+- `/home/user/Ai-Ready/src/app/api/auth/signup/route.ts`
 
 **Issue:**
 When users sign up, NO subscription is created. Users get no default plan, which means:
@@ -59,7 +59,7 @@ if (freePlan) {
 ### 1.2 CRITICAL: No PDF Access Control by Plan
 **Severity: CRITICAL**
 **Files:**
-- `/home/user/Court-Case-Packet/src/app/api/pdf/generate/route.ts`
+- `/home/user/Ai-Ready/src/app/api/pdf/generate/route.ts`
 
 **Issue:**
 The PDF generation endpoint does NOT verify if the user has access to the requested PDF type based on their subscription plan. Any user can request 'pro' or 'cto' PDFs regardless of their plan.
@@ -120,8 +120,8 @@ if (!allowedPdfTypes[userPlan]?.includes(pdfType)) {
 ### 1.3 CRITICAL: No Plan Limit Enforcement
 **Severity: CRITICAL**
 **Files:**
-- `/home/user/Court-Case-Packet/src/app/api/assessments/route.ts`
-- `/home/user/Court-Case-Packet/src/app/api/pdf/generate/route.ts`
+- `/home/user/Ai-Ready/src/app/api/assessments/route.ts`
+- `/home/user/Ai-Ready/src/app/api/pdf/generate/route.ts`
 
 **Issue:**
 Plan limits are stored in database but NEVER enforced:
@@ -182,7 +182,7 @@ if ((plan.limits as any).assessmentsPerMonth > 0) {
 ### 1.4 HIGH: No Duplicate Assessment Prevention
 **Severity: HIGH**
 **Files:**
-- `/home/user/Court-Case-Packet/src/app/api/assessments/route.ts`
+- `/home/user/Ai-Ready/src/app/api/assessments/route.ts`
 
 **Issue:**
 Users can create unlimited duplicate assessments with the same data, potentially inflating statistics or creating confusion.
@@ -212,7 +212,7 @@ if (recentIncomplete) {
 ### 1.5 MEDIUM: Incomplete Assessment Handling
 **Severity: MEDIUM**
 **Files:**
-- `/home/user/Court-Case-Packet/src/app/api/assessments/[id]/complete/route.ts`
+- `/home/user/Ai-Ready/src/app/api/assessments/[id]/complete/route.ts`
 
 **Issue:**
 No validation that all questions have been answered before marking assessment complete. Users can complete assessments with missing responses.
@@ -253,7 +253,7 @@ if (assessment.responses.length < allActiveQuestions.length) {
 ### 2.1 MEDIUM: Invalid Score Handling
 **Severity: MEDIUM**
 **Files:**
-- `/home/user/Court-Case-Packet/src/lib/scoring.ts` (lines 212-221)
+- `/home/user/Ai-Ready/src/lib/scoring.ts` (lines 212-221)
 
 **Issue:**
 `calculatePillarScore()` assumes all responses have valid `answerValue` integers, but the code doesn't validate:
@@ -305,7 +305,7 @@ export function calculatePillarScore(
 ### 2.2 MEDIUM: Risk Hotspot Logic Incomplete
 **Severity: MEDIUM**
 **Files:**
-- `/home/user/Court-Case-Packet/src/lib/scoring.ts` (lines 44-67)
+- `/home/user/Ai-Ready/src/lib/scoring.ts` (lines 44-67)
 
 **Issue:**
 Risk hotspots are only identified for scores < 40 (high) and < 60 (medium), but low severity is never added:
@@ -354,7 +354,7 @@ Either remove low severity from interface or implement it:
 ### 2.3 MEDIUM: Pillar Weight Inconsistency
 **Severity: MEDIUM**
 **Files:**
-- `/home/user/Court-Case-Packet/src/app/api/assessments/[id]/complete/route.ts` (line 64)
+- `/home/user/Ai-Ready/src/app/api/assessments/[id]/complete/route.ts` (line 64)
 
 **Issue:**
 Pillar weights are hardcoded as 1.0 instead of using question weights:
@@ -401,9 +401,9 @@ const pillarScoresArray = Object.entries(pillarScoresMap).map(([pillar, score]) 
 ### 3.1 CRITICAL: No Admin Route Protection
 **Severity: CRITICAL**
 **Files:**
-- `/home/user/Court-Case-Packet/src/app/api/admin/dashboard/route.ts`
-- `/home/user/Court-Case-Packet/src/app/api/admin/users/route.ts`
-- `/home/user/Court-Case-Packet/src/middleware.ts` (empty directory!)
+- `/home/user/Ai-Ready/src/app/api/admin/dashboard/route.ts`
+- `/home/user/Ai-Ready/src/app/api/admin/users/route.ts`
+- `/home/user/Ai-Ready/src/middleware.ts` (empty directory!)
 
 **Issue:**
 Admin endpoints have NO authentication or authorization checks. Any authenticated user can access admin data:
@@ -449,7 +449,7 @@ export async function GET(request: Request) {
 ### 3.2 HIGH: No User-Organization Relationship Validation
 **Severity: HIGH**
 **Files:**
-- `/home/user/Court-Case-Packet/src/app/api/assessments/route.ts` (line 87)
+- `/home/user/Ai-Ready/src/app/api/assessments/route.ts` (line 87)
 
 **Issue:**
 When creating an assessment, the code assumes `user.organizationId` is valid without checking:
@@ -494,7 +494,7 @@ if (user?.organizationId) {
 ### 3.3 MEDIUM: Response Upsert Allows Duplicate Updates
 **Severity: MEDIUM**
 **Files:**
-- `/home/user/Court-Case-Packet/src/app/api/responses/route.ts` (lines 33-56)
+- `/home/user/Ai-Ready/src/app/api/responses/route.ts` (lines 33-56)
 
 **Issue:**
 Uses upsert for responses, allowing silent overwrites:
@@ -693,7 +693,7 @@ const isSubscriptionValid = user?.subscriptions?.[0]?.status === 'ACTIVE' ||
 ### 5.1 MEDIUM: No Answer Type Validation
 **Severity: MEDIUM**
 **Files:**
-- `/home/user/Court-Case-Packet/src/app/api/responses/route.ts`
+- `/home/user/Ai-Ready/src/app/api/responses/route.ts`
 
 **Issue:**
 Responses don't validate answer type matches question:

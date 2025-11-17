@@ -294,7 +294,7 @@ ADMIN_PASSWORD=<secure-password>    # Admin password
 - **Frontend:** https://court-case-packet.vercel.app
 - **Backend:** https://haiec--casepack-backend-fastapi-app.modal.run
 - **API Docs:** https://haiec--casepack-backend-fastapi-app.modal.run/docs
-- **GitHub:** https://github.com/subodhkc/Court-Case-Packet
+- **GitHub:** https://github.com/subodhkc/Ai-Ready
 
 ### Deployment Branch
 `claude/fix-vercel-pipeline-0123m8QxR7cBKvo5Zq11D4H9`

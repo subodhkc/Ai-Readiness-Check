@@ -128,7 +128,7 @@ https://haiec--casepack-backend-fastapi-app.modal.run/docs
 ## 🔍 Monitor Deployment
 
 **GitHub Actions:**
-https://github.com/subodhkc/Court-Case-Packet/actions
+https://github.com/subodhkc/Ai-Ready/actions
 
 **Vercel Deployments:**
 https://vercel.com/suvodkc-7643s-projects/court-case-packet
@@ -174,7 +174,7 @@ Look for ✅ green checkmark indicating success!
 - `DEPLOYMENT.md` - Detailed deployment guide
 
 ### GitHub Repository
-https://github.com/subodhkc/Court-Case-Packet
+https://github.com/subodhkc/Ai-Ready
 
 ### Main Branch (Consolidated)
 `claude/fix-vercel-pipeline-0123m8QxR7cBKvo5Zq11D4H9`

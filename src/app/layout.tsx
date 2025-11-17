@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import './globals.css';
 import { cn } from '@/lib/utils';
+import { CookieBanner } from '@/components/cookie-consent';
 
 export const metadata: Metadata = {
   title: 'HAIEC AI Readiness Scorecard',
@@ -24,6 +25,7 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <body className={cn('font-sans min-h-screen bg-background antialiased')}>
         {children}
+        <CookieBanner />
       </body>
     </html>
   );

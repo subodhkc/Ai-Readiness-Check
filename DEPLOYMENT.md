@@ -23,8 +23,8 @@
 ### 1. Clone and Configure
 
 ```bash
-git clone https://github.com/subodhkc/Court-Case-Packet.git
-cd Court-Case-Packet
+git clone https://github.com/subodhkc/Ai-Ready.git
+cd Ai-Ready
 
 # Copy environment template
 cp .env.example .env
@@ -416,7 +416,7 @@ docker-compose down && docker-compose up -d
 Add to crontab for auto-deletion of expired cases:
 
 ```bash
-0 2 * * * cd /path/to/Court-Case-Packet && docker-compose exec -T backend python -m app.scripts.cleanup_expired_cases
+0 2 * * * cd /path/to/Ai-Ready && docker-compose exec -T backend python -m app.scripts.cleanup_expired_cases
 ```
 
 ---
@@ -440,5 +440,5 @@ Add to crontab for auto-deletion of expired cases:
 
 For issues:
 - Check logs first
-- Review [GitHub Issues](https://github.com/subodhkc/Court-Case-Packet/issues)
+- Review [GitHub Issues](https://github.com/subodhkc/Ai-Ready/issues)
 - Contact: support@casepack.com (if configured)

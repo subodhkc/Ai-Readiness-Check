@@ -37,7 +37,7 @@
 
 #### Step 3: Deploy Backend API
 1. Click "+ New" → "GitHub Repo"
-2. Select: `subodhkc/Court-Case-Packet`
+2. Select: `subodhkc/Ai-Ready`
 3. Click "Add Variables" → "Add All" from this list:
 
 ```env
@@ -107,7 +107,7 @@ PREMIUM_PRICE_CENTS=5000
 
 #### Step 2: Import Repository
 1. Click "Import Git Repository"
-2. Select: `subodhkc/Court-Case-Packet`
+2. Select: `subodhkc/Ai-Ready`
 3. Click "Import"
 
 #### Step 3: Configure Project

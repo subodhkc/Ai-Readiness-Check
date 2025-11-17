@@ -9,7 +9,7 @@ This security audit identified **10 major vulnerabilities** including critical a
 
 ### 1. Missing Authentication on Admin API Routes
 
-**File:** `/home/user/Court-Case-Packet/src/app/api/admin/dashboard/route.ts`
+**File:** `/home/user/Ai-Ready/src/app/api/admin/dashboard/route.ts`
 **Line:** 4-62
 **Severity:** CRITICAL
 **Status:** Not Protected
@@ -60,7 +60,7 @@ export async function GET() {
 
 ### 2. Missing Authentication and Authorization on Admin Users Endpoint
 
-**File:** `/home/user/Court-Case-Packet/src/app/api/admin/users/route.ts`
+**File:** `/home/user/Ai-Ready/src/app/api/admin/users/route.ts`
 **Line:** 4-67
 **Severity:** CRITICAL
 **Status:** Not Protected
@@ -98,7 +98,7 @@ Any unauthenticated user can:
 
 ### 3. Missing Role-Based Access Control (RBAC) Enforcement
 
-**File:** `/home/user/Court-Case-Packet/src/lib/auth.ts`
+**File:** `/home/user/Ai-Ready/src/lib/auth.ts`
 **Line:** 110-119
 **Severity:** HIGH
 **Status:** Function Exists But Never Used
@@ -146,7 +146,7 @@ if (!requireAdminRole(session)) {
 
 ### 4. Cross-Site Scripting (XSS) Vulnerability in Email Templates
 
-**File:** `/home/user/Court-Case-Packet/src/lib/email.ts`
+**File:** `/home/user/Ai-Ready/src/lib/email.ts`
 **Lines:** 80, 108, 71 (Multiple instances)
 **Severity:** HIGH
 **Status:** Vulnerable
@@ -201,7 +201,7 @@ export async function sendAssessmentCompletedEmail(
 
 ### 5. XSS Vulnerability in PDF Generator
 
-**File:** `/home/user/Court-Case-Packet/src/lib/pdf-generator.ts`
+**File:** `/home/user/Ai-Ready/src/lib/pdf-generator.ts`
 **Lines:** 37, 94-95, 106, 131-134
 **Severity:** HIGH
 **Status:** Vulnerable
@@ -293,7 +293,7 @@ export async function generateProPDF(assessment: AssessmentWithDetails): Promise
 
 ### 6. Missing Password Strength Validation
 
-**File:** `/home/user/Court-Case-Packet/src/app/api/auth/signup/route.ts`
+**File:** `/home/user/Ai-Ready/src/app/api/auth/signup/route.ts`
 **Line:** 5-30
 **Severity:** MEDIUM
 **Status:** Vulnerable
@@ -391,7 +391,7 @@ export async function POST(request: Request) {
 
 ### 7. Unvalidated User Input in Query Parameters
 
-**File:** `/home/user/Court-Case-Packet/src/app/api/assessments/route.ts`
+**File:** `/home/user/Ai-Ready/src/app/api/assessments/route.ts`
 **Line:** 13-20
 **Severity:** MEDIUM
 **Status:** Vulnerable
@@ -450,7 +450,7 @@ export async function GET(request: Request) {
 
 ### 8. Sensitive Data Exposed in Development Logs
 
-**File:** `/home/user/Court-Case-Packet/src/lib/prisma.ts`
+**File:** `/home/user/Ai-Ready/src/lib/prisma.ts`
 **Line:** 7-9
 **Severity:** MEDIUM
 **Status:** Vulnerable
@@ -497,7 +497,7 @@ if (process.env.DEBUG_DATABASE === 'true') {
 
 ### 9. Long Session Expiry Without Refresh Mechanism
 
-**File:** `/home/user/Court-Case-Packet/src/lib/auth.ts`
+**File:** `/home/user/Ai-Ready/src/lib/auth.ts`
 **Line:** 88-91
 **Severity:** MEDIUM
 **Status:** Vulnerable
@@ -550,7 +550,7 @@ async jwt({ token }) {
 
 ### 10. Unused Input Sanitization Function
 
-**File:** `/home/user/Court-Case-Packet/src/lib/utils.ts`
+**File:** `/home/user/Ai-Ready/src/lib/utils.ts`
 **Line:** 88-93
 **Severity:** MEDIUM
 **Status:** Not Implemented
@@ -601,7 +601,7 @@ const sanitizedOrgName = escapeHtml(organizationName);
 
 ### 11. Missing Rate Limiting Implementation
 
-**File:** `/home/user/Court-Case-Packet/.env.example`
+**File:** `/home/user/Ai-Ready/.env.example`
 **Line:** 72-74
 **Severity:** LOW
 **Status:** Not Implemented

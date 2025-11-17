@@ -353,7 +353,7 @@ The application is **100% code-complete**. The user only needs to:
 ### Repository Access
 
 The repository is ready for deployment:
-- **GitHub**: https://github.com/subodhkc/Court-Case-Packet
+- **GitHub**: https://github.com/subodhkc/Ai-Ready
 - **Branch**: `claude/build-casepack-app-019jM835d2S1u4k2BZp9J13G`
 - **Status**: Clean working tree, all changes committed and pushed
 

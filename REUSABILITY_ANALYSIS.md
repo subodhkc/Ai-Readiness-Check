@@ -506,10 +506,10 @@ def process_file(file_id):
 **Files to Copy:**
 ```bash
 cp /home/user/LogSense/infra/security.py \
-   /home/user/Court-Case-Packet/backend/app/infrastructure/security_middleware.py
+   /home/user/Ai-Ready/backend/app/infrastructure/security_middleware.py
 
 cp /home/user/LogSense/infra/error_handler.py \
-   /home/user/Court-Case-Packet/backend/app/infrastructure/error_handler.py
+   /home/user/Ai-Ready/backend/app/infrastructure/error_handler.py
 ```
 
 **Update `main.py`:**
@@ -657,7 +657,7 @@ After integration:
 
 ```bash
 # 1. Create infrastructure directory
-cd /home/user/Court-Case-Packet/backend/app
+cd /home/user/Ai-Ready/backend/app
 mkdir -p infrastructure
 
 # 2. Copy critical security modules
@@ -711,16 +711,16 @@ docker-compose logs backend
 ```bash
 # From LogSense to CasePack
 cp /home/user/LogSense/infra/security.py \
-   /home/user/Court-Case-Packet/backend/app/infrastructure/security_middleware.py
+   /home/user/Ai-Ready/backend/app/infrastructure/security_middleware.py
 
 cp /home/user/LogSense/infra/error_handler.py \
-   /home/user/Court-Case-Packet/backend/app/infrastructure/error_handler.py
+   /home/user/Ai-Ready/backend/app/infrastructure/error_handler.py
 
 cp /home/user/LogSense/infra/http.py \
-   /home/user/Court-Case-Packet/backend/app/infrastructure/http_client.py
+   /home/user/Ai-Ready/backend/app/infrastructure/http_client.py
 
 cp /home/user/LogSense/infra/cascade_logging.py \
-   /home/user/Court-Case-Packet/backend/app/infrastructure/cascade_logging.py
+   /home/user/Ai-Ready/backend/app/infrastructure/cascade_logging.py
 
 # Note: storage.py and pdf_builder.py need adaptation, not direct copy
 ```

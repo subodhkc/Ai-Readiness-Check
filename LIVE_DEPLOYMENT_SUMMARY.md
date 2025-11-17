@@ -34,7 +34,7 @@
 | Service | URL | Status |
 |---------|-----|--------|
 | **Frontend** | https://court-case-packet.vercel.app | ✅ LIVE |
-| **GitHub Repo** | https://github.com/subodhkc/Court-Case-Packet | ✅ LIVE |
+| **GitHub Repo** | https://github.com/subodhkc/Ai-Ready | ✅ LIVE |
 | **Vercel Dashboard** | https://vercel.com/suvodkc-7643s-projects/court-case-packet | ✅ ACCESSIBLE |
 
 ### ⏳ Not Yet Deployed (But Ready)
@@ -288,7 +288,7 @@ ALLOWED_ORIGINS=https://court-case-packet.vercel.app
 ### For Development
 ```bash
 # Clone repository
-git clone https://github.com/subodhkc/Court-Case-Packet.git
+git clone https://github.com/subodhkc/Ai-Ready.git
 
 # Frontend local development
 cd frontend

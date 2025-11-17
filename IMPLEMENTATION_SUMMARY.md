@@ -400,7 +400,7 @@ alembic upgrade head
 ## Contact & Support
 
 **Email**: admin@haiec.com
-**Repository**: https://github.com/subodhkc/Court-Case-Packet
+**Repository**: https://github.com/subodhkc/Ai-Ready
 **Branch**: claude/build-casepack-app-019jM835d2S1u4k2BZp9J13G
 
 ---

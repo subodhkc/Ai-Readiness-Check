@@ -12,7 +12,7 @@ if ! command -v git &> /dev/null; then
 fi
 
 # Get current directory
-REPO_DIR="Court-Case-Packet"
+REPO_DIR="Ai-Ready"
 
 # Check if we're already in the repo
 if [ -d ".git" ]; then
@@ -20,7 +20,7 @@ if [ -d ".git" ]; then
 else
     # Clone the repository
     echo "📥 Cloning repository..."
-    git clone https://github.com/subodhkc/Court-Case-Packet.git
+    git clone https://github.com/subodhkc/Ai-Ready.git
     cd $REPO_DIR
 fi
 
